@@ -1,0 +1,150 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+  }
+
+  .cart-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+  }
+
+  .cart-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .cart-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  }
+
+  .cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .cart-item-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 20px;
+    flex-grow: 1;
+  }
+
+  .cart-item-details p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #555;
+  }
+
+  .quantity-control {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .quantity-control button {
+    padding: 8px 15px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .quantity-control button:hover {
+    background-color: #0056b3;
+  }
+
+  .remove-btn {
+    padding: 8px 15px;
+    font-size: 16px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .remove-btn:hover {
+    background-color: #d32f2f;
+  }
+
+  /* إجمالي السلة */
+  #total {
+    font-size: 22px;
+    font-weight: 600;
+    text-align: right;
+    padding-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  #total p {
+    margin: 0;
+    color: #333;
+  }
+
+  /* زر الشراء */
+  .checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background-color:  #d32f2f;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .checkout-btn:hover {
+    background-color: #218838;
+  }
+
+  /* تحسين التفاعل مع العناصر */
+  .checkout-btn:active, .remove-btn:active, .quantity-control button:active {
+    transform: scale(0.98);
+  }
+
+  /* تأكيد تجاوب العناصر */
+  @media (max-width: 576px) {
+    .cart-item {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cart-item img {
+      margin-bottom: 15px;
+    }
+
+    .cart-item-details {
+      align-items: center;
+      text-align: center;
+    }
+
+    .remove-btn {
+      margin-top: 10px;
+    }
+  }

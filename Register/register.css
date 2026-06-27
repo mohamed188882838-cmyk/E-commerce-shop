@@ -1,0 +1,5 @@
+
+.navbar-expand-lg .navbar-nav {
+    flex-direction: row-reverse;
+    width: 100%;
+}
